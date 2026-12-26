@@ -1,0 +1,48 @@
+{
+ "repo": "110000-united-kingdom-apis-for-agents-by-agentpopulation",
+ "title": "United Kingdom API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 111885,
+ "unique_urls": 111885,
+ "services": 501,
+ "formats": {
+  "xml": 1179,
+  "json": 110281,
+  "geojson": 201,
+  "csv": 224
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 57134,
+  "Government & Open Data": 47205,
+  "Transport & Mobility": 1917,
+  "Hydrology & Oceans": 1880,
+  "Environment": 1601,
+  "Statistics & Economy": 634,
+  "Hazards": 510,
+  "Science": 340,
+  "Energy": 329,
+  "Maritime": 195,
+  "Weather & Climate": 85,
+  "Health": 52,
+  "Other": 2,
+  "Finance": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `GB` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/United_Kingdom_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 111885
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
